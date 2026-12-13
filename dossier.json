@@ -1,0 +1,10 @@
+{
+  "competition": "u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31",
+  "title": "The Cowlick on the Left",
+  "entry_txt": "Don't flatten your left cowlick. It's the only one of us happy to be up at 6:30.",
+  "chars": 80,
+  "bytes": 80,
+  "files": {
+    "main.ts": "Writes the single-line UTF-8 bathroom-mirror note (80 chars, 80 bytes) to /output/entry.txt after verifying length (1..140), non-whitespace, and single-line constraints."
+  }
+}
